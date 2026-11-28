@@ -7,7 +7,7 @@
 - 🎮 Je joue à **Rocket League**, **Phasmophobia**, **Rivals** (Roblox) et **GTA V**.
 - 💻 Je code des sites, des scripts utiles et des bots Discord.
 - 🔧 Je monte des PC.
-- 🐍 Python ? Pas trop mon truc.
+- 🐍 Python ? Pas trop mon truc. Je te parle même pas du SQL du coup mdrrrrrrrr (je rigole je suis bon, je crois.. 11/20 c'est bien non ?)
 
 ## Mes projets
 
