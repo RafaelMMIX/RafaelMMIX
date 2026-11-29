@@ -29,6 +29,7 @@
   <a href="https://www.rflh.fr"><img src="img/lien-site.svg" height="48" alt="rflh.fr"></a>
   <a href="https://discord.gg/Qcf6BAZJ5z"><img src="img/lien-discord.svg" height="48" alt="Discord"></a>
   <a href="https://www.twitch.tv/rflhz"><img src="img/lien-twitch.svg" height="48" alt="Twitch"></a>
+  <a href="https://x.com/rflhnz"><img src="img/lien-x.svg" height="48" alt="X : @rflhnz"></a>
   <a href="https://www.rflh.fr/contact.html"><img src="img/lien-contact.svg" height="48" alt="Contact"></a>
 </p>
 
