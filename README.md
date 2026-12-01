@@ -4,9 +4,10 @@
 
 ## En bref
 
+- 🎓 En Terminale, spé NSI et LLCE Anglais.
 - 🎮 Je joue à **Rocket League**, **Phasmophobia**, **Rivals** (Roblox) et **GTA V**.
 - 💻 Je code des sites, des scripts utiles et des bots Discord.
-- 🔧 Je monte des PC.
+- 🧱 Je crée des jeux sur Roblox Studio, comme **CUT THE WORLD**.
 - 🐍 Python ? Pas trop mon truc. Je te parle même pas du SQL du coup mdrrrrrrrr (je rigole je suis bon, je crois.. 11/20 c'est bien non ?)
 
 ## Mes projets
@@ -27,7 +28,7 @@
 
 <p align="center">
   <a href="https://www.rflh.fr"><img src="img/lien-site.svg" height="48" alt="rflh.fr"></a>
-  <a href="https://discord.gg/Qcf6BAZJ5z"><img src="img/lien-discord.svg" height="48" alt="Discord"></a>
+  <a href="https://discord.gg/xndgurTVqr"><img src="img/lien-discord.svg" height="48" alt="Discord"></a>
   <a href="https://www.twitch.tv/rflhz"><img src="img/lien-twitch.svg" height="48" alt="Twitch"></a>
   <a href="https://x.com/rflhnz"><img src="img/lien-x.svg" height="48" alt="X : @rflhnz"></a>
   <a href="https://www.rflh.fr/contact.html"><img src="img/lien-contact.svg" height="48" alt="Contact"></a>
